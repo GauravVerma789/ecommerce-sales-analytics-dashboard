@@ -1,5 +1,3 @@
-Since you were building the **End-to-End E-Commerce Sales Analytics Dashboard in Tableau**, here is a **clean, professional GitHub README** you can directly paste into your repository.
-
 ---
 
 # 📊 E-Commerce Sales Analytics Dashboard
@@ -139,5 +137,6 @@ dashboard/ecommerce_dashboard.twbx
 
 GitHub:
 (https://github.com/GauravVerma789)
+
 
 
